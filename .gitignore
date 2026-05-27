@@ -1,0 +1,32 @@
+# Data (large files, don't track)
+data/
+*.csv
+*.pdf
+
+# Outputs
+outputs/
+
+# ARIS internals
+.aris/
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+*.env
